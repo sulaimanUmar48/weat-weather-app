@@ -8,7 +8,6 @@ import { FaBars, FaSearch, FaTint, FaUser } from "react-icons/fa"
 import { WiDaySunny, WiStrongWind } from "react-icons/wi"
 import { toast } from "react-toastify"
 import axios from "axios"
-import city from "../../assets/city.list.json"
 
 const Home = () => {
 
