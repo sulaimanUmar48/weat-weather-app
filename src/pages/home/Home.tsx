@@ -207,7 +207,7 @@ const Home = () => {
             <div className="flex justify-between mt-10 px-6">
               <div className="relative flex items-center">
                 <button
-                className=" p-3 rounded-full active:bg-white/30 active:outline-1 outline-white transition duration-200 ease-out"
+                className=" p-3 rounded-full active:bg-white/30 active:outline-1 outline-white transition duration-200 ease-out cursor-pointer"
                 // onClick={()=>{handleLogOut()}}
                 onClick={()=>{setIsProfileMenuActive(prev => !prev); setIsModalVisible(false); setIsNavBarActive(false)}}
                 >
@@ -233,7 +233,7 @@ const Home = () => {
               
               <div className="relative">
                 <button 
-                className="w-20 h-20 bg-white/20 border-1 border-white rounded-full flex justify-center items-center text-3xl active:scale-90 transition duration-300"
+                className="w-20 h-20 bg-white/20 border-1 border-white rounded-full flex justify-center items-center text-3xl active:scale-90 transition duration-300 cursor-pointer"
                 onClick={()=>{setIsModalVisible(prev => !prev); setIsNavBarActive(false); setIsProfileMenuActive(false)}}
                 >
                   <FaSearch className="text-white"/>
@@ -242,10 +242,10 @@ const Home = () => {
 
                   {/* SEARCH MODAL */}
                  
-                  <div className={`absolute flex items-center gap-3 bg-white/30  py-4 px-5 backdrop-blur-2xl rounded bottom-[150%] left-1/2 -translate-x-1/2 border-white border-1 ${!isModalVisible && "pointer-events-none translate-y-10 opacity-0"} transition ease-out duration-300`}>
+                  <div className={`absolute flex items-center gap-3 bg-white/30  py-4 px-5 backdrop-blur-2xl rounded bottom-[150%] left-1/2 -translate-x-1/2 border-white border-1 ${!isModalVisible && "pointer-events-none translate-y-10 opacity-0"} transition ease-out duration-300 `}>
                       <input 
                       type="text" 
-                      className="w-64 border-1 border-white outline-0 rounded-full pl-9 pr-2 py-2 text-sm text-white focus:border-white"
+                      className="w-64 border-1 border-white outline-0 rounded-full pl-9 pr-2 py-2 text-sm focus:border-white"
                       value={cityInput}
                       onChange={ e => {setCityInput(e.target.value)} }
                       />
@@ -269,7 +269,7 @@ const Home = () => {
               </div>
 
               <div className="relative flex justify-center items-center">
-                <button className=" h-fit p-3 rounded-full active:bg-white/30 active:outline-1 outline-white transition duration-200 ease-out"
+                <button className=" h-fit p-3 rounded-full active:bg-white/30 active:outline-1 outline-white transition duration-200 ease-out cursor-pointer"
                 onClick={()=>{setIsNavBarActive(prev => !prev); setIsProfileMenuActive(false); setIsModalVisible(false)}}
                 >
                   <FaBars className="text-white" size={24}/>

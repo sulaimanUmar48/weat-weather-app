@@ -127,12 +127,12 @@ const Profile = () => {
 
   return (
     <main className="h-full max-h-full relative overflow-hidden pt-14 px-6">
-        <div className="w-12 h-12 bg-white/20 flex justify-center items-center rounded-full border-1 border-white/40 active:bg-white/40 active:border-white active:scale-90 transition duration-200 ease-out"
+        <div className="w-12 h-12 bg-white/20 flex justify-center items-center rounded-full border-1 border-white/40 active:bg-white/40 active:border-white active:scale-90 transition duration-200 ease-out md:absolute" 
         onClick={()=>{navigate("/")}}
         >
             <FaArrowLeft className="text-2xl text-white"/>
         </div>
-        <div className="flex justify-center relative z-1000">
+        <div className="flex justify-center relative z-1000 sm:-translate-">
             <div className="relative w-fit">
                 <figure className="w-33 h-33 bg-white/40 rounded-full max-h-33 max-w-33 overflow-hidden outline-6 outline-white/40">
                     <img 
