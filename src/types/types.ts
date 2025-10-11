@@ -10,3 +10,17 @@ export type AuthStoreState = {
     signOut: () => Promise<void>;
     initializeAuth: () => void
 }
+
+
+// OPEN WEATHER CITY LIST TYPE
+
+export type OpenWeatherCity = {
+    id: number
+    name: string
+    state: string
+    country: string
+    coord: {
+        lon: string
+        lat: string
+    }
+}

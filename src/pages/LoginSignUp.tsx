@@ -58,7 +58,13 @@ const LoginSignUp = () => {
 
       toast.success("Successfully Signed In")
 
-      navigate("/", {replace: true})
+      if(formState === "login"){
+        navigate("/", {replace: true})
+      }
+      else if(formState === "signup"){
+        navigate("/profile-signup", {replace: true})
+      }
+
       setLoading(false)
     }
     catch(err: any){

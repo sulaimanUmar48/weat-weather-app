@@ -1,7 +1,8 @@
 import { initializeApp } from "firebase/app";
-import { getFirestore } from "firebase/firestore";
+import { collection, getFirestore } from "firebase/firestore";
 import { getAuth } from "firebase/auth";
 import { getAnalytics } from "firebase/analytics";
+import { getStorage } from "firebase/storage"
 
 const firebaseConfig = {
   apiKey: "AIzaSyAWzYjzxteOUosIyB5_19Tzj39A91-Uszw",
@@ -19,3 +20,9 @@ const analytics = getAnalytics(app);
 
 export const db = getFirestore(app)
 export const auth = getAuth(app)
+export const storage = getStorage(app)
+
+
+// Collections
+
+export const usersCollection = collection(db, "users")

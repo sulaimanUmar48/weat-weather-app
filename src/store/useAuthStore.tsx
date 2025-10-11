@@ -4,7 +4,6 @@ import { auth } from "../firebase/config"
 import type { AuthStoreState } from "../types/types";
 
 
-
 export const useAuthStore = create<AuthStoreState>((set) => ({
     user: null,
     loading: true,
