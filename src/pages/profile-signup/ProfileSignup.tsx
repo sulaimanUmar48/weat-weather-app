@@ -1,25 +1,25 @@
 import { FaCamera, FaUser } from "react-icons/fa"
 import { useAuthStore } from "../../store/useAuthStore"
 import { useEffect, useState } from "react"
-import { setDoc, doc } from "firebase/firestore"
-import { storage, usersCollection } from "../../firebase/config"
-import { toast } from "react-toastify"
+// import { setDoc, doc } from "firebase/firestore"
+// import { storage, usersCollection } from "../../firebase/config"
+// import { toast } from "react-toastify"
 import { useNavigate } from "react-router-dom"
-import { getDownloadURL, ref, uploadBytes } from "firebase/storage"
+// import { getDownloadURL, ref, uploadBytes } from "firebase/storage"
 
 
 const ProfileSignup = () => {
 
     const { user, loading, initializeAuth } = useAuthStore()
     
-    const [userName, setUserName] = useState("")
+    // const [userName, setUserName] = useState("")
 
     const [image, setImage] = useState<File | null>(null)
     const [profileImgUrl, setProfileImgUrl] = useState("")
     
     
     const navigate = useNavigate()
-    const imageRef = ref(storage, `images/profile_images/${user?.uid}`)
+    // const imageRef = ref(storage, `images/profile_images/${user?.uid}`)
 
     useEffect(()=>{
         initializeAuth()
@@ -52,19 +52,19 @@ const ProfileSignup = () => {
         uploadProfilePicture()
     }, [image])
 
-    const updateUsername = async () => {
-        try{
-            await setDoc(doc(usersCollection, `${user?.uid}`), {
-                username: "",
-                profileImgURL: "",
-                userID: user?.uid,
-                email: user?.email
-            })
-        }
-        catch(err: any){
-            toast.error(err.code)
-        }
-    }
+    // const updateUsername = async () => {
+    //     try{
+    //         await setDoc(doc(usersCollection, `${user?.uid}`), {
+    //             username: "",
+    //             profileImgURL: "",
+    //             userID: user?.uid,
+    //             email: user?.email
+    //         })
+    //     }
+    //     catch(err: any){
+    //         toast.error(err.code)
+    //     }
+    // }
 
     const uploadProfilePicture = async () => {
         if(image){

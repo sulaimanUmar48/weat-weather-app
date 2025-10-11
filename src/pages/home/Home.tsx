@@ -33,11 +33,6 @@ const Home = () => {
   const [cityName, setCityName] = useState<string>("")
   const [cityInput, setCityInput] = useState<string>("")
 
-  // location details
-
-  const [longitude, setLongitude] = useState(0)
-  const [latitude, setLatitude] = useState(0)
-
 
   // Protected ROUTES AND IMMEDIATE REROUTING UPON SESSION EXPIRATION
 

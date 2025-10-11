@@ -1,12 +1,10 @@
-import type { IconBaseProps } from "react-icons"
 import { FaCloudMoon } from "react-icons/fa"
 
 type Props = {
     day: string
-    icon: React.ComponentType<IconBaseProps> 
 }
 
-const DailyForecast = ({day, icon}: Props) => {
+const DailyForecast = ({day}: Props) => {
   return (
     <div className="w-fit bg-text-secondary/40 outline-1 outline-white flex flex-col items-center px-1.5 mr-1 rounded-full py-4">
         <p className="text-xs mb-2">{day}</p>

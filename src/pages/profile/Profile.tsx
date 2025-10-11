@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import { FaArrowLeft, FaCamera, FaEye } from "react-icons/fa"
+import { FaArrowLeft, FaCamera} from "react-icons/fa"
 import { toast } from "react-toastify"
 import { auth } from "../../firebase/config"
 import { reauthenticateWithCredential, EmailAuthProvider, updatePassword, deleteUser } from "firebase/auth"
@@ -10,8 +10,6 @@ useAuthStore
 
 const Profile = () => {
 
-    // Password STATE
-    const [isPasswordVisible, setIsPasswordVisible] = useState<boolean>(false)
     const {user, initializeAuth} = useAuthStore()
 
     // Account creation Date
